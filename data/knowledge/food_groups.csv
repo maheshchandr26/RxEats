@@ -1,0 +1,21 @@
+﻿group_id,group_name,description,interaction_basis
+FG001,High Fat Foods,Foods rich in total fat,Total Fat
+FG002,High Potassium Foods,Foods high in potassium,Potassium
+FG003,High Vitamin K Foods,Foods rich in Vitamin K,Vitamin K
+FG004,High Sodium Foods,Foods high in sodium,Sodium
+FG005,High Fiber Foods,Foods rich in dietary fiber,Dietary Fiber
+FG006,High Calcium Foods,Foods rich in calcium,Calcium
+FG007,High Iron Foods,Foods rich in iron,Iron
+FG008,Dairy Products,Milk and milk products,Calcium / Protein
+FG009,Grapefruit Products,Grapefruit and juice,Furanocoumarins
+FG010,Alcoholic Beverages,Drinks containing ethanol,Alcohol
+FG011,Caffeinated Products,"Coffee, tea, energy drinks",Caffeine
+FG012,Tyramine Rich Foods,Aged and fermented foods,Tyramine
+FG013,Garlic Products,Garlic and supplements,Allicin
+FG014,Soy Products,Soybeans and soy foods,Isoflavones
+FG015,Green Tea Products,Green tea and extracts,Catechins
+FG016,High Sugar Foods,Foods high in sugars,Sugar
+FG017,High Cholesterol Foods,Foods rich in cholesterol,Cholesterol
+FG018,High Protein Foods,Foods rich in protein,Protein
+FG019,Citrus Fruits,Citrus fruits except grapefruit,Vitamin C
+FG020,Leafy Green Vegetables,Green leafy vegetables,Vitamin K

@@ -1,0 +1,6 @@
+﻿drug_name,nutrient,operator,threshold,unit,severity,reason,recommendation
+Warfarin,vitamin_k_ug,>=,100,ug,High,High vitamin K intake may reduce the anticoagulant effect of warfarin.,Maintain consistent vitamin K intake.
+Lisinopril,potassium_mg,>=,400,mg,Moderate,High potassium intake may increase the risk of hyperkalemia.,Avoid excessive potassium-rich foods.
+Atorvastatin,fat_g,>=,15,g,Moderate,High-fat meals may influence atorvastatin absorption.,Take consistently with respect to meals.
+Levothyroxine,calcium_mg,>=,200,mg,High,Calcium may reduce levothyroxine absorption.,Separate medication and calcium-rich foods by at least 4 hours.
+Digoxin,fiber_g,>=,10,g,Moderate,High dietary fiber may reduce digoxin absorption.,Separate medication from high-fiber meals if advised.

@@ -1,0 +1,34 @@
+﻿nutrient_id,nutrient_name,usda_column,unit,category,description
+N001,Energy,energy_kcal,kcal,Macronutrient,Total metabolizable energy
+N002,Protein,protein_g,g,Macronutrient,Total protein
+N003,Total Fat,fat_g,g,Macronutrient,Total dietary fat
+N004,Carbohydrate,carbs_g,g,Macronutrient,Total carbohydrate
+N005,Dietary Fiber,fiber_g,g,Macronutrient,Dietary fiber
+N006,Sugars,sugar_g,g,Macronutrient,Total sugars
+N007,Water,water_g,g,Other,Water content
+N008,Calcium,calcium_mg,mg,Mineral,Calcium
+N009,Iron,iron_mg,mg,Mineral,Iron
+N010,Magnesium,magnesium_mg,mg,Mineral,Magnesium
+N011,Phosphorus,phosphorus_mg,mg,Mineral,Phosphorus
+N012,Potassium,potassium_mg,mg,Mineral,Potassium
+N013,Sodium,sodium_mg,mg,Mineral,Sodium
+N014,Zinc,zinc_mg,mg,Mineral,Zinc
+N015,Copper,copper_mg,mg,Mineral,Copper
+N016,Manganese,manganese_mg,mg,Mineral,Manganese
+N017,Selenium,selenium_ug,µg,Mineral,Selenium
+N018,Vitamin A,vitamin_a_ug,µg,Vitamin,Vitamin A
+N019,Vitamin C,vitamin_c_mg,mg,Vitamin,Vitamin C
+N020,Vitamin D,vitamin_d_ug,µg,Vitamin,Vitamin D
+N021,Vitamin E,vitamin_e_mg,mg,Vitamin,Vitamin E
+N022,Vitamin K,vitamin_k_ug,µg,Vitamin,Vitamin K
+N023,Thiamine (B1),vitamin_b1_mg,mg,Vitamin,Vitamin B1
+N024,Riboflavin (B2),vitamin_b2_mg,mg,Vitamin,Vitamin B2
+N025,Niacin (B3),vitamin_b3_mg,mg,Vitamin,Vitamin B3
+N026,Vitamin B6,vitamin_b6_mg,mg,Vitamin,Vitamin B6
+N027,Folate,folate_ug,µg,Vitamin,Folate
+N028,Vitamin B12,vitamin_b12_ug,µg,Vitamin,Vitamin B12
+N029,Choline,choline_mg,mg,Vitamin-like,Choline
+N030,Cholesterol,cholesterol_mg,mg,Lipid,Dietary cholesterol
+N031,Saturated Fat,saturated_fat_g,g,Lipid,Saturated fat
+N032,Monounsaturated Fat,monounsaturated_fat_g,g,Lipid,Monounsaturated fat
+N033,Polyunsaturated Fat,polyunsaturated_fat_g,g,Lipid,Polyunsaturated fat
