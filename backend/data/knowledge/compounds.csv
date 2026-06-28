@@ -1,0 +1,21 @@
+﻿compound_id,compound_name,category,found_in,clinical_significance
+C001,Caffeine,Stimulant,"Coffee, Tea, Energy drinks",May interact with CNS and cardiovascular drugs
+C002,Alcohol (Ethanol),Alcohol,"Beer, Wine, Spirits","Increases sedation, liver toxicity, bleeding risk"
+C003,Tyramine,Biogenic Amine,"Aged cheese, Fermented foods",Hypertensive crisis with MAO inhibitors
+C004,Furanocoumarins,Plant Compound,Grapefruit,CYP3A4 inhibition
+C005,Allicin,Organosulfur Compound,Garlic,May increase bleeding risk
+C006,Curcumin,Polyphenol,Turmeric,May affect anticoagulants
+C007,Capsaicin,Alkaloid,Chili Peppers,May alter GI absorption
+C008,Catechins,Polyphenol,Green Tea,May interfere with warfarin
+C009,Isoflavones,Phytoestrogen,Soy,Hormonal interactions
+C010,Resveratrol,Polyphenol,"Grapes, Red Wine",Possible anticoagulant effects
+C011,Oxalates,Organic Acid,"Spinach, Beetroot",Reduces calcium absorption
+C012,Phytates,Plant Compound,"Whole grains, Beans",Reduces mineral absorption
+C013,Tannins,Polyphenol,"Tea, Coffee",Reduces iron absorption
+C014,Piperine,Alkaloid,Black Pepper,Increases drug bioavailability
+C015,Glycyrrhizin,Saponin,Licorice,Can increase blood pressure
+C016,Nitrates,Nitrogen Compound,"Beetroot, Leafy vegetables",May interact with nitrate medications
+C017,Histamine,Biogenic Amine,Fermented foods,May trigger reactions with some medications
+C018,Goitrogens,Plant Compound,"Cabbage, Broccoli, Kale",May interfere with thyroid hormone therapy
+C019,Coumarins,Plant Compound,Cinnamon (Cassia),May increase bleeding risk
+C020,Solanine,Glycoalkaloid,Green potatoes,Potential toxicity at high levels

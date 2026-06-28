@@ -1,0 +1,53 @@
+﻿interaction_id,drug_id,trigger_type,trigger,mechanism_id,severity,evidence,clinical_effect,recommendation
+1,1,Nutrient,Vitamin K,M003,High,Strong,Reduced anticoagulant effect,Maintain consistent Vitamin K intake
+2,1,Food Group,Leafy Green Vegetables,M003,High,Strong,Reduces Warfarin effectiveness,Do not suddenly increase leafy greens
+3,5,Compound,Alcohol,M006,High,Strong,Increased bleeding risk,Avoid excessive alcohol
+4,6,Compound,Alcohol,M006,High,Moderate,Increased bleeding risk,Limit alcohol
+5,7,Food Group,Grapefruit Products,M001,High,Strong,Increased atorvastatin concentration,Avoid grapefruit
+6,8,Food Group,Grapefruit Products,M001,High,Strong,Increased simvastatin concentration,Avoid grapefruit
+7,9,Food Group,Grapefruit Products,M001,Moderate,Strong,Increased rosuvastatin concentration,Avoid grapefruit
+8,11,Nutrient,Potassium,M005,Moderate,Strong,Hyperkalemia,Avoid excessive potassium intake
+9,12,Nutrient,Potassium,M005,Moderate,Strong,Hyperkalemia,Avoid potassium supplements
+10,13,Nutrient,Potassium,M005,Moderate,Strong,Hyperkalemia,Monitor potassium intake
+11,14,Nutrient,Potassium,M005,Moderate,Strong,Hyperkalemia,Avoid excessive potassium-rich foods
+12,15,Nutrient,Potassium,M005,Moderate,Strong,Hyperkalemia,Monitor potassium levels
+13,21,Food Group,High Fiber Foods,M004,Moderate,Moderate,Reduced Digoxin absorption,Separate meals by 2 hours
+14,21,Nutrient,Calcium,M002,Moderate,Moderate,Reduced Digoxin absorption,Avoid taking together
+15,22,Nutrient,Potassium,M005,High,Strong,Increased hypokalemia risk,Consume potassium-rich foods
+16,23,Nutrient,Potassium,M005,Moderate,Strong,Potassium depletion,Monitor potassium
+17,24,Nutrient,Potassium,M005,High,Strong,Hyperkalemia,Avoid potassium supplements
+18,25,Compound,Alcohol,M006,High,Strong,Increased lactic acidosis risk,Avoid alcohol
+19,26,Compound,Alcohol,M006,Moderate,Moderate,Increased hypoglycemia,Limit alcohol
+20,27,Compound,Alcohol,M006,Moderate,Moderate,Increased hypoglycemia,Limit alcohol
+21,29,Nutrient,Calcium,M002,High,Strong,Reduced Levothyroxine absorption,Separate by 4 hours
+22,29,Food Group,Dairy Products,M002,High,Strong,Reduced absorption,Take on an empty stomach
+23,30,Food Group,High Fat Foods,M007,Low,Moderate,Delayed absorption,Take before meals
+24,31,Food Group,High Fat Foods,M007,Low,Moderate,Delayed absorption,Take before meals
+25,32,Food Group,High Fat Foods,M007,Low,Moderate,Delayed absorption,Take before meals
+26,33,Nutrient,Calcium,M002,High,Strong,Reduced Ciprofloxacin absorption,Avoid dairy within 2 hours
+27,33,Food Group,Dairy Products,M002,High,Strong,Reduced antibiotic absorption,Separate by 2 hours
+28,34,Nutrient,Calcium,M002,High,Strong,Reduced Levofloxacin absorption,Avoid dairy within 2 hours
+29,35,Nutrient,Calcium,M002,High,Strong,Reduced Doxycycline absorption,Separate by 2 hours
+30,36,Nutrient,Calcium,M002,High,Strong,Reduced Tetracycline absorption,Separate by 2 hours
+31,41,Compound,Alcohol,M006,Moderate,Moderate,Increased GI bleeding,Limit alcohol
+32,42,Compound,Alcohol,M006,Moderate,Moderate,Increased GI bleeding,Limit alcohol
+33,43,Compound,Alcohol,M006,Moderate,Moderate,Increased GI bleeding,Limit alcohol
+34,44,Compound,Alcohol,M006,High,Strong,Increased liver toxicity,Avoid alcohol
+35,45,Nutrient,Sodium,M005,Moderate,Strong,Fluid retention,Limit sodium intake
+36,46,Nutrient,Sodium,M005,Moderate,Strong,Increased blood pressure,Reduce salt intake
+37,47,Compound,Alcohol,M006,High,Strong,CNS depression,Avoid alcohol
+38,48,Food Group,Grapefruit Products,M001,Moderate,Moderate,Increased Carbamazepine level,Avoid grapefruit
+39,49,Compound,Alcohol,M006,High,Strong,Increased CNS depression,Avoid alcohol
+40,50,Compound,Alcohol,M006,High,Strong,Severe CNS depression,Avoid alcohol
+41,30,Food Group,High Protein Foods,10,Moderate,Strong,Reduced Levodopa absorption,Take medicine 30 minutes before meals
+42,21,Food Group,High Calcium Foods,2,Moderate,Strong,Reduced Digoxin absorption,Avoid taking together
+43,11,Food Group,High Potassium Foods,5,High,Strong,Hyperkalemia risk,Monitor potassium levels
+44,5,Food Group,High Fat Foods,8,Low,Moderate,Delayed drug absorption,Take before meals
+45,35,Food Group,High Sodium Foods,12,Moderate,Moderate,Reduced antihypertensive effect,Reduce sodium intake
+46,7,Food Group,High Fiber Foods,6,Moderate,Strong,Reduced drug absorption,Separate medicine and meal by 2 hours
+47,18,Food Group,High Vitamin K Foods,1,High,Strong,Reduced anticoagulant effect,Maintain consistent Vitamin K intake
+48,26,Food Group,High Cholesterol Foods,13,Low,Moderate,Increased cardiovascular burden,Limit dietary cholesterol
+49,15,Food Group,High Sugar Foods,14,Moderate,Moderate,Poor glycemic control,Reduce sugar intake
+50,9,Food Group,High Magnesium Foods,15,Moderate,Strong,Chelation decreases absorption,Take medication 2 hours apart
+51,14,Food Group,High Iron Foods,16,Moderate,Strong,Reduced antibiotic absorption,Avoid simultaneous intake
+52,32,Food Group,High Protein Foods,17,Low,Moderate,Increased renal workload,Maintain adequate hydration
