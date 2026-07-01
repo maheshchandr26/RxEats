@@ -1,18 +1,20 @@
 ﻿explanation_id,mechanism_id,explanation
-E001,M001,"Grapefruit inhibits CYP3A4, increasing the amount of drug absorbed into the bloodstream."
-E002,M002,"Calcium binds with the drug in the intestine, reducing absorption."
-E003,M003,"Vitamin K counteracts the action of warfarin, reducing its effectiveness."
-E004,M004,High-fiber meals slow or reduce drug absorption from the intestine.
-E005,M005,Potassium-rich foods combined with ACE inhibitors may increase potassium to unsafe levels.
-E006,M006,Alcohol may increase toxicity or adverse effects when combined with certain medications.
-E007,M007,"High-fat meals delay stomach emptying, changing the rate of drug absorption."
-E008,M012,Combining alcohol or certain foods with anticoagulants may significantly increase bleeding risk.
-E009,M013,"Alcohol enhances the sedative effects of CNS depressants, increasing drowsiness and accident risk."
-E010,M019,"Alcohol and certain drugs together may overload the liver, increasing the risk of liver damage."
-E011,M010,High protein meals reduce Levodopa absorption by competing with amino acid transporters.
-E012,M012,Excess sodium intake decreases the effectiveness of antihypertensive medications.
-E013,M013,High cholesterol intake increases cardiovascular risk in susceptible patients.
-E014,M014,High sugar intake reduces diabetic medication effectiveness by increasing blood glucose.
-E015,M015,Magnesium forms insoluble complexes with several medications reducing absorption.
-E016,M016,"Iron binds certain antibiotics in the intestine, lowering their absorption."
-E017,M017,High protein intake can alter the pharmacokinetics of some medications.
+E001,M001,"Grapefruit inhibits the CYP3A4 enzyme, reducing drug metabolism and increasing blood concentrations of susceptible medications, which may increase the risk of adverse effects."
+E002,M002,"Calcium binds to certain medications in the gastrointestinal tract, forming insoluble complexes that reduce drug absorption and effectiveness."
+E003,M003,"Vitamin K counteracts the anticoagulant effect of vitamin K antagonists such as warfarin, reducing their ability to prevent blood clot formation."
+E004,M004,"High-fiber foods can delay gastric emptying or bind certain medications, reducing their absorption and therapeutic effectiveness."
+E005,M005,Potassium-rich foods may increase the risk of hyperkalemia when combined with medications that increase or retain potassium. Patients should monitor potassium intake and serum potassium levels.
+E006,M006,"Alcohol may increase drug toxicity, sedation, liver injury, or other adverse effects depending on the medication involved."
+E007,M007,"High-fat meals delay gastric emptying and may alter the rate or extent of drug absorption, affecting the onset of therapeutic action."
+E008,M008,"Tyramine-rich foods can trigger excessive catecholamine release in patients taking monoamine oxidase inhibitors (MAOIs), leading to hypertensive crisis."
+E009,M009,Caffeine-containing foods and beverages may enhance stimulant effects or reduce the effectiveness of medications intended to promote relaxation or sleep.
+E010,M010,"High-protein meals compete with amino acid transport mechanisms, reducing the absorption of medications such as levodopa."
+E011,M011,"Foods rich in vitamin C or acidic beverages may alter the absorption or metabolism of certain medications, changing their therapeutic response."
+E012,M012,Excess sodium intake may reduce the effectiveness of antihypertensive medications by promoting fluid retention and increasing blood pressure.
+E013,M013,High dietary cholesterol or saturated fat intake may counteract lipid-lowering therapy and increase cardiovascular risk over time.
+E014,M014,"High sugar intake may increase blood glucose levels, reducing the effectiveness of antidiabetic medications and making glycemic control more difficult."
+E015,M015,"Magnesium can bind with certain medications in the intestine, forming complexes that decrease drug absorption and bioavailability."
+E016,M016,"Iron can bind to certain antibiotics and other medications in the gastrointestinal tract, significantly reducing their absorption."
+E017,M017,"High protein intake may alter the pharmacokinetics or absorption of certain medications, potentially changing their clinical effectiveness."
+E018,M018,Dairy products containing calcium may reduce the absorption of certain antibiotics and other medications if taken together.
+E019,M019,"Alcohol and hepatotoxic medications may produce additive liver toxicity, increasing the risk of liver injury."

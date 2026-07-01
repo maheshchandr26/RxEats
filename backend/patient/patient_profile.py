@@ -213,38 +213,38 @@ class PatientProfile:
     # Filter Patient Drugs
     # ---------------------------------------------
 
-    def filter_interactions(
+    def filter_interactions(self, interactions, medications):
 
-        self,
+        print("\n========== FILTER DEBUG ==========")
+        print("Patient medications:", medications)
 
-        interactions,
+        meds = {m.strip().lower() for m in medications}
 
-        medications
+        print("Normalized meds:", meds)
 
-    ):
+        print("\nInteractions received:")
 
-        if len(medications) == 0:
-
-            return interactions
-
-        meds = {
-
-            x.lower()
-
-            for x in medications
-
-        }
+        for interaction in interactions:
+            print(interaction)
 
         filtered = []
 
         for interaction in interactions:
 
-            if interaction["drug"].lower() in meds:
+            drug = (
+                interaction.get("drug")
+                or interaction.get("drug_name")
+                or ""
+            ).strip().lower()
 
-                filtered.append(
+            print(f"Comparing '{drug}' with {meds}")
 
-                    interaction
+            if drug in meds:
+                print("MATCH")
+                filtered.append(interaction)
+            else:
+               print("NO MATCH")
 
-                )
+        print("\nFiltered:", filtered)
 
         return filtered

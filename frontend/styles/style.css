@@ -1,0 +1,63 @@
+.stApp{
+
+    background:#0F172A;
+
+}
+
+/* Cards */
+
+.card{
+
+    background:#1E293B;
+
+    padding:25px;
+
+    border-radius:18px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.25);
+
+    margin-bottom:20px;
+
+}
+
+/* Titles */
+
+.title{
+
+    font-size:42px;
+
+    font-weight:700;
+
+    color:white;
+
+}
+
+/* Subtitle */
+
+.subtitle{
+
+    color:#94A3B8;
+
+}
+
+/* Risk Card */
+
+.risk{
+
+    font-size:52px;
+
+    font-weight:bold;
+
+}
+
+/* Section */
+
+.section{
+
+    font-size:26px;
+
+    font-weight:600;
+
+    color:white;
+
+}

@@ -49,18 +49,16 @@ class GraphSearch:
 
     def search(self, query):
 
+        query = query.lower().strip()
+
         result = process.extractOne(
-
             query,
-
             self.food_names,
-
+            processor=str.lower,
             score_cutoff=60
-
         )
 
         if result is None:
-
             return None
 
         food_name = result[0]
@@ -68,13 +66,9 @@ class GraphSearch:
         node = self.food_lookup[food_name]
 
         return {
-
             "node": node,
-
             "food_name": food_name,
-
             "score": result[1]
-
         }
 
     # --------------------------------------------------

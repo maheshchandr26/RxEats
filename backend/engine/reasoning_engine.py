@@ -9,7 +9,7 @@ Author: Mahesh Chandra
 from graph.graph_builder import KnowledgeGraphBuilder
 from graph.graph_reasoner import GraphReasoner
 from graph.graph_visualizer import GraphVisualizer
-
+from graph.graph_search import GraphSearch
 
 class ReasoningEngine:
 
@@ -36,7 +36,8 @@ class ReasoningEngine:
         # ----------------------------------------
 
         self.reasoner = GraphReasoner(
-            self.graph
+            self.graph,
+            self.data_manager
         )
 
         # ----------------------------------------

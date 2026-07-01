@@ -38,3 +38,15 @@ def analyze(request: AnalyzeRequest):
     report = generator.generate(report)
 
     return jsonable_encoder(report)
+
+@router.get("/foods")
+def get_foods():
+    return sorted(reasoner.graph_search.food_names)
+@router.get("/drugs")
+def get_drugs():
+    return sorted(
+        reasoner.dm.drugs["drug_name"].tolist()
+    )
+@router.get("/search_food")
+def search_food(q: str):
+    return reasoner.graph_search.search_contains(q)

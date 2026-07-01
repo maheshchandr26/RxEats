@@ -450,12 +450,23 @@ class KnowledgeGraphBuilder:
 
         for _, row in explanations.iterrows():
 
-            mechanism_node = \
-                f"MECHANISM_{row['mechanism_id']}"
+            mechanism_node = f"MECHANISM_{row    ['mechanism_id']}"
+            explanation_node = f"EXPLANATION_{row    ['explanation_id']}"
 
-            explanation_node = \
-                f"EXPLANATION_{row['explanation_id']}"
+        # Create explanation node
+            self.graph.add_node(
 
+                explanation_node,
+
+                explanation_id=row["explanation_id"],
+
+                text=row["explanation"],
+
+                type="Explanation"
+
+            )
+
+        # Connect mechanism -> explanation
             self.graph.add_edge(
 
                 mechanism_node,
@@ -536,58 +547,130 @@ class KnowledgeGraphBuilder:
 
     def build_nutrient_drug_edges(self):
 
+        print("\nBuilding Nutrient → Drug edges...")
+
         interactions = self.dm.interactions
 
         nutrient_lookup = {}
 
+    # -----------------------------
+    # Build lookup table
+    # -----------------------------
+
         for _, row in self.dm.nutrients.iterrows():
 
             nutrient_lookup[
-                row["nutrient_name"]
+                str(row["nutrient_name"]).strip().lower    ()
             ] = row["nutrient_id"]
+
+        count = 0
+
+    # -----------------------------
+    # Build edges
+    # -----------------------------
 
         for _, row in interactions.iterrows():
 
-            if row["trigger_type"] != "nutrient":
+            trigger_type = (
+                str(row["trigger_type"])
+                .strip()
+                .lower()
+            )
+
+            if trigger_type != "nutrient":
                 continue
 
-            if row["trigger"] not in nutrient_lookup:
+            trigger = (
+                str(row["trigger"])
+                .strip()
+                .lower()
+            )
+
+            if trigger not in nutrient_lookup:
+
+                print(
+                    "❌ Nutrient not found:",
+                    repr(trigger)
+                )
+
                 continue
 
             nutrient_node = (
-
-                f"NUTRIENT_"
-
-                f"{nutrient_lookup[row['trigger']]}"
-
+                f"NUTRIENT_{nutrient_lookup[trigger]}"
             )
 
-            drug_node = f"DRUG_{row['drug_id']}"
+            drug_node = (
+                f"DRUG_{row['drug_id']}"
+            )
 
             self.graph.add_edge(
 
                 nutrient_node,
 
-                drug_node,
+               drug_node,
 
-                relation="AFFECTS",
+               relation="AFFECTS",
 
-                interaction_id=row["interaction_id"],
+               interaction_id=row["interaction_id"],
 
-                severity=row["severity"],
+              severity=row["severity"],
 
-                evidence=row["evidence"],
+               evidence=row["evidence"],
 
-                clinical_effect=row["clinical_effect"],
+               clinical_effect=row["clinical_effect"],
 
-                recommendation=row["recommendation"],
+               recommendation=row["recommendation"],
 
-                mechanism=row["mechanism_id"],
+               mechanism=row["mechanism_id"],
 
-                source="Clinical Pharmacology Database",
+              source="Clinical Pharmacology Database",
 
-                confidence=0.99
+              confidence=0.99
 
+            )
+
+            count += 1
+
+            print(
+                f"✅ {trigger} -> {drug_node}"
+            )
+
+        print(
+            f"\nTotal Nutrient→Drug edges created :     {count}"
+        )
+
+    # -----------------------------
+    # Verify Potassium node
+    # -----------------------------
+
+        potassium = nutrient_lookup.get("potassium")
+
+        if potassium is not None:
+
+         potassium_node = f"NUTRIENT_{potassium}"
+
+         print("\n========== POTASSIUM EDGES ==========")
+
+         total = 0
+
+        for _, target, edge in self.graph.out_edges(
+                potassium_node,
+                data=True
+            ):
+
+               if edge.get("relation") != "AFFECTS":
+                   continue
+
+               total += 1
+
+               print(
+                    target,
+                 self.graph.nodes[target]["name"]
+                )
+
+        print(
+                "Total Potassium Drug Edges:",
+                total
             )
         # -------------------------------------------------
     # Compound -> Food

@@ -13,9 +13,10 @@ from graph.graph_search import GraphSearch
 
 class GraphReasoner:
 
-    def __init__(self, graph):
+    def __init__(self, graph, data_manager):
 
         self.graph = graph
+        self.dm = data_manager
         self.search = GraphSearch(graph)
 
         self.food_index = {}
@@ -166,36 +167,31 @@ class GraphReasoner:
 
         food_node = self.find_food(food_name)
 
+        print("Food Node:", food_node)
+
         if food_node is None:
-            return []
+         return []
+
+        print("Outgoing edges:")
+
+        for _, target, edge in self.graph.out_edges    (food_node, data=True):
+            print(target, edge)
 
         groups = []
 
-        for _, target, edge in self.graph.out_edges(
-            food_node,
-            data=True
-        ):
+        for _, target, edge in self.graph.out_edges    (food_node, data=True):
 
-            if edge.get("relation") != "BELONGS_TO":
-                continue
+           if edge.get("relation") != "BELONGS_TO":
+               continue
 
-            group = self.graph.nodes[target]
+           group = self.graph.nodes[target]
 
-            groups.append({
-
-                "id": target,
-
-                "group_name": group["name"],
-
-                "description": group.get(
-                    "description", ""
-                ),
-
-                "interaction_basis": group.get(
-                    "interaction_basis", ""
-                )
-
-            })
+           groups.append({
+               "id": target,
+               "group_name": group["name"],
+               "description": group.get    ("description", ""),
+              "interaction_basis": group.get    ("interaction_basis", "")
+          })
 
         return groups
         # --------------------------------------------------
@@ -239,7 +235,7 @@ class GraphReasoner:
                     continue
 
                 visited.add(key)
-
+                
                 interactions.append({
 
                     "drug_node": drug_node,
@@ -336,7 +332,11 @@ class GraphReasoner:
                 if len(explanation):
 
                     clinical_explanation = explanation.iloc[0]["explanation"]
-
+                print(
+                 nutrient["name"],
+                  "->",
+                 drug["name"]
+                )
                 interactions.append({
 
                     "drug_node": drug_node,
@@ -353,7 +353,7 @@ class GraphReasoner:
 
                     "recommendation": edge["recommendation"],
 
-                    "mechanism": mechanism_name,
+                    "mechanism_id": mechanism_id,
 
                     "clinical_explanation": clinical_explanation
 
@@ -380,15 +380,15 @@ class GraphReasoner:
                 mechanism = self.graph.nodes[mechanism_node]
 
                 for _, exp_node, edge in self.graph.out_edges(
-                    mechanism_node,
-                    data=True
-                ):
+                 mechanism_node,
+                 data=True
+             ):
 
-                    if edge.get("relation") == "HAS_EXPLANATION":
+                 if edge.get("relation") != "HAS_EXPLANATION":
+                     continue
 
-                        explanation = self.graph.nodes[exp_node]
-
-                        break
+                 explanation = self.graph.nodes[exp_node]
+                 break
             
             enriched.append({
 
@@ -454,46 +454,97 @@ class GraphReasoner:
 
         report["food_groups"] = groups
 
+        # --------------------------------------------------
+# Get interactions from Food Groups
+# --------------------------------------------------
+
+        group_interactions = self.get_drugs_from_groups(groups)
+
+        print("\n========== GROUP INTERACTIONS ==========")
+
+        for interaction in group_interactions:
+           print(interaction["drug_name"])
+
+# --------------------------------------------------
+# Get interactions from Nutrients
+# --------------------------------------------------
+
+        nutrient_interactions = self.        get_drugs_from_nutrients(
+         nutrients
+)
+
+        print("\n========== NUTRIENT INTERACTIONS ==========")
+
+        for interaction in nutrient_interactions:
+           print(interaction["drug_name"])
+
+# --------------------------------------------------
+# Merge
+# --------------------------------------------------
+
         interactions = []
 
-        interactions.extend(
+        interactions.extend(group_interactions)
 
-            self.get_drugs_from_groups(
+        interactions.extend(nutrient_interactions)
 
-                groups
+        print("\n========== COMBINED INTERACTIONS ==========")
 
+        for interaction in interactions:
+            print(interaction["drug_name"])
+
+# --------------------------------------------------
+# Remove duplicates
+# --------------------------------------------------
+
+        unique = {}
+
+        for interaction in interactions:
+
+            key = (
+                interaction["drug_id"],
+                interaction.get("clinical_effect", "")
             )
 
-        )
-        print("\nFood Groups:")
-        print(groups)
-        print()
+            unique[key] = interaction
 
-        interactions.extend(
+        interactions = list(unique.values())
 
-            self.get_drugs_from_nutrients(
+        print("\n========== UNIQUE INTERACTIONS ==========")
 
-                nutrients
+        for interaction in interactions:
+            print(interaction["drug_name"])
 
-            )
-
-        )
-
+# --------------------------------------------------
+# Enrich
+# --------------------------------------------------
+        interactions = self.merge_interactions(interactions)
         report["interactions"] = self.enrich_interactions(
-
             interactions
-
         )
+
+        print("\n========== AFTER ENRICH ==========")
+
+        for interaction in report["interactions"]:
+            print(interaction["drug"])
+
+# --------------------------------------------------
+# Patient Filtering
+# --------------------------------------------------
+
         from patient.patient_profile import PatientProfile
 
         patient = PatientProfile(self.graph)
-        report["interactions"] = patient.filter_interactions(
 
-                report["interactions"],
+        report["interactions"] = patient.filter_interactions        (
+            report["interactions"],
+            medications
+        )
 
-                medications
+        print("\n========== AFTER FILTER ==========")
 
-)  
+        for interaction in report["interactions"]:
+            print(interaction["drug"])
 
         severities = [
 
@@ -518,7 +569,64 @@ class GraphReasoner:
         print("\nInteractions:")
         print(report["interactions"])
         return report
-        # --------------------------------------------------
+        # 
+        # 
+        #--------------------------------------------------
+    def merge_interactions(self, interactions):
+
+        merged = {}
+
+        severity_rank = {
+            "None": 0,
+            "Low": 1,
+            "Moderate": 2,
+            "High": 3
+        }
+
+        for interaction in interactions:
+
+            drug = interaction["drug_name"]
+
+            if drug not in merged:
+                merged[drug] = interaction.copy()
+                continue
+
+            existing = merged[drug]
+
+        # Keep the higher severity
+            if severity_rank.get(
+                interaction["severity"], 0
+            ) > severity_rank.get(
+                existing["severity"], 0
+            ):
+                existing["severity"] = interaction    ["severity"]
+
+        # Prefer interaction having a mechanism
+            if (
+                not existing.get("mechanism_id")
+                and interaction.get("mechanism_id")
+            ):
+                existing["mechanism_id"] = interaction    ["mechanism_id"]
+
+        # Prefer richer clinical effect
+            if (
+                len(interaction.get("clinical_effect", "")) >
+                len(existing.get("clinical_effect", ""))
+            ):
+                existing["clinical_effect"] = interaction    ["clinical_effect"]
+
+        # Combine recommendations
+            recs = set()
+
+            if existing.get("recommendation"):
+                recs.add(existing["recommendation"])
+
+            if interaction.get("recommendation"):
+                recs.add(interaction["recommendation"])
+
+            existing["recommendation"] = " | ".join    (sorted(recs))
+
+        return list(merged.values())    
     # Explainable Reasoning Path
     # --------------------------------------------------
 
