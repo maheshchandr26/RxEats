@@ -1,0 +1,19 @@
+﻿threshold_id,nutrient_name,operator,threshold,unit,assigns_group
+T001,Total Fat,>=,20,g,High Fat Foods
+T002,Total Fat,>=,35,g,Very High Fat Foods
+T003,Potassium,>=,400,mg,High Potassium Foods
+T004,Potassium,>=,700,mg,Very High Potassium Foods
+T005,Vitamin K,>=,80,µg,High Vitamin K Foods
+T006,Vitamin K,>=,200,µg,Very High Vitamin K Foods
+T007,Sodium,>=,500,mg,High Sodium Foods
+T008,Sodium,>=,1000,mg,Very High Sodium Foods
+T009,Dietary Fiber,>=,5,g,High Fiber Foods
+T010,Dietary Fiber,>=,10,g,Very High Fiber Foods
+T011,Calcium,>=,200,mg,High Calcium Foods
+T012,Calcium,>=,500,mg,Very High Calcium Foods
+T013,Iron,>=,4,mg,High Iron Foods
+T014,Iron,>=,8,mg,Very High Iron Foods
+T015,Protein,>=,15,g,High Protein Foods
+T016,Protein,>=,30,g,Very High Protein Foods
+T017,Sugar,>=,20,g,High Sugar Foods
+T018,Cholesterol,>=,100,mg,High Cholesterol Foods

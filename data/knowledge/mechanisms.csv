@@ -1,0 +1,28 @@
+﻿mechanism_id,mechanism_name,description
+M001,CYP3A4 Inhibition,Food inhibits CYP3A4 enzyme causing increased drug concentration
+M002,Chelation,Minerals bind to drugs and reduce absorption
+M003,Vitamin Antagonism,Nutrient counteracts the pharmacological effect of the drug
+M004,Reduced Absorption,Food decreases gastrointestinal absorption
+M005,Electrolyte Imbalance,Food alters electrolyte balance affecting drug safety
+M006,Increased Toxicity,Food increases toxicity or adverse effects
+M007,Delayed Gastric Emptying,Food delays gastric emptying and drug absorption
+M008,Enzyme Induction,Food induces drug metabolism reducing effectiveness
+M009,Protein Binding Competition,Nutrients alter protein binding
+M010,Altered Bioavailability,Food changes drug bioavailability
+M011,Altered Gastric pH,Food changes stomach pH affecting absorption
+M012,Increased Bleeding Risk,Combined effect increases bleeding tendency
+M013,Increased Sedation,Food or compound enhances sedative effects
+M014,Reduced Drug Effectiveness,Food lowers therapeutic efficacy
+M015,Additive Hypoglycemia,Food enhances glucose-lowering effects
+M016,Increased Blood Pressure,Food contributes to hypertension during therapy
+M017,Increased Hyperkalemia,Food elevates potassium causing toxicity
+M018,Increased Hypokalemia,Drug-induced potassium loss worsened by diet
+M019,Hepatotoxicity Enhancement,Food increases liver toxicity risk
+M020,Nephrotoxicity Enhancement,Food increases kidney toxicity risk
+10,Protein Competition,Amino acids compete with drug transport
+12,Sodium Counteraction,Excess sodium reduces antihypertensive efficacy
+13,Lipid Burden,High cholesterol increases cardiovascular risk
+14,Glycemic Load,High sugar worsens glucose control
+15,Mineral Chelation,Magnesium binds medications reducing absorption
+16,Iron Chelation,Iron decreases absorption of several antibiotics
+17,Protein Metabolism,High protein intake alters pharmacokinetics

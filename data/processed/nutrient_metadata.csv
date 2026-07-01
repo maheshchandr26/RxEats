@@ -1,0 +1,18 @@
+column,description
+food_id,Unique Food ID
+food_name,Food Name
+usda_food_id,Calcium (mg)
+calcium_mg,Carbohydrates (g)
+carbs_g,Fat (g)
+fiber_g,Fiber (g)
+iron_mg,Iron (mg)
+magnesium_mg,Magnesium (mg)
+potassium_mg,Potassium (mg)
+protein_g,Protein (g)
+sodium_mg,Sodium (mg)
+fat_g,Sugar (g)
+vitamin_a_ug,Vitamin A (ug)
+vitamin_b12_ug,Vitamin B12 (ug)
+vitamin_c_mg,Vitamin C (mg)
+vitamin_d_ug,Vitamin D (ug)
+vitamin_k_ug,Vitamin K (ug)

@@ -1,0 +1,18 @@
+﻿explanation_id,mechanism_id,explanation
+E001,M001,"Grapefruit inhibits CYP3A4, increasing the amount of drug absorbed into the bloodstream."
+E002,M002,"Calcium binds with the drug in the intestine, reducing absorption."
+E003,M003,"Vitamin K counteracts the action of warfarin, reducing its effectiveness."
+E004,M004,High-fiber meals slow or reduce drug absorption from the intestine.
+E005,M005,Potassium-rich foods combined with ACE inhibitors may increase potassium to unsafe levels.
+E006,M006,Alcohol may increase toxicity or adverse effects when combined with certain medications.
+E007,M007,"High-fat meals delay stomach emptying, changing the rate of drug absorption."
+E008,M012,Combining alcohol or certain foods with anticoagulants may significantly increase bleeding risk.
+E009,M013,"Alcohol enhances the sedative effects of CNS depressants, increasing drowsiness and accident risk."
+E010,M019,"Alcohol and certain drugs together may overload the liver, increasing the risk of liver damage."
+E011,M010,High protein meals reduce Levodopa absorption by competing with amino acid transporters.
+E012,M012,Excess sodium intake decreases the effectiveness of antihypertensive medications.
+E013,M013,High cholesterol intake increases cardiovascular risk in susceptible patients.
+E014,M014,High sugar intake reduces diabetic medication effectiveness by increasing blood glucose.
+E015,M015,Magnesium forms insoluble complexes with several medications reducing absorption.
+E016,M016,"Iron binds certain antibiotics in the intestine, lowering their absorption."
+E017,M017,High protein intake can alter the pharmacokinetics of some medications.

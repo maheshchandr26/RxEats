@@ -1,0 +1,51 @@
+﻿drug_id,drug_name,generic_name,drug_class,mechanism,primary_use
+1,Warfarin,Warfarin,Anticoagulant,Vitamin K antagonist,Prevention of thromboembolism
+2,Apixaban,Apixaban,Anticoagulant,Factor Xa inhibitor,Stroke prevention
+3,Rivaroxaban,Rivaroxaban,Anticoagulant,Factor Xa inhibitor,Deep vein thrombosis
+4,Dabigatran,Dabigatran,Anticoagulant,Direct thrombin inhibitor,Atrial fibrillation
+5,Aspirin,Aspirin,Antiplatelet,COX-1 inhibitor,Cardiovascular protection
+6,Clopidogrel,Clopidogrel,Antiplatelet,P2Y12 inhibitor,Stroke prevention
+7,Atorvastatin,Atorvastatin,Statin,HMG-CoA reductase inhibitor,Hyperlipidemia
+8,Simvastatin,Simvastatin,Statin,HMG-CoA reductase inhibitor,Hyperlipidemia
+9,Rosuvastatin,Rosuvastatin,Statin,HMG-CoA reductase inhibitor,Hyperlipidemia
+10,Pravastatin,Pravastatin,Statin,HMG-CoA reductase inhibitor,Hyperlipidemia
+11,Lisinopril,Lisinopril,ACE Inhibitor,ACE inhibition,Hypertension
+12,Enalapril,Enalapril,ACE Inhibitor,ACE inhibition,Hypertension
+13,Ramipril,Ramipril,ACE Inhibitor,ACE inhibition,Hypertension
+14,Losartan,Losartan,ARB,Angiotensin II receptor blocker,Hypertension
+15,Valsartan,Valsartan,ARB,Angiotensin II receptor blocker,Hypertension
+16,Amlodipine,Amlodipine,Calcium Channel Blocker,Calcium channel blockade,Hypertension
+17,Nifedipine,Nifedipine,Calcium Channel Blocker,Calcium channel blockade,Hypertension
+18,Metoprolol,Metoprolol,Beta Blocker,Beta-1 receptor blockade,Hypertension
+19,Atenolol,Atenolol,Beta Blocker,Beta-1 receptor blockade,Hypertension
+20,Propranolol,Propranolol,Beta Blocker,Non-selective beta blockade,Hypertension
+21,Digoxin,Digoxin,Cardiac Glycoside,Na+/K+ ATPase inhibition,Heart failure
+22,Furosemide,Furosemide,Loop Diuretic,NKCC2 inhibition,Edema
+23,Hydrochlorothiazide,Hydrochlorothiazide,Thiazide Diuretic,NCC inhibition,Hypertension
+24,Spironolactone,Spironolactone,Potassium Sparing Diuretic,Aldosterone antagonist,Heart failure
+25,Metformin,Metformin,Biguanide,AMPK activation,Type 2 Diabetes
+26,Glimepiride,Glimepiride,Sulfonylurea,Insulin secretion,Type 2 Diabetes
+27,Glibenclamide,Glibenclamide,Sulfonylurea,Insulin secretion,Type 2 Diabetes
+28,Insulin,Human Insulin,Hormone,Insulin replacement,Diabetes Mellitus
+29,Levothyroxine,Levothyroxine,Thyroid Hormone,Synthetic T4,Hypothyroidism
+30,Omeprazole,Omeprazole,Proton Pump Inhibitor,Proton pump inhibition,GERD
+31,Pantoprazole,Pantoprazole,Proton Pump Inhibitor,Proton pump inhibition,GERD
+32,Esomeprazole,Esomeprazole,Proton Pump Inhibitor,Proton pump inhibition,GERD
+33,Ciprofloxacin,Ciprofloxacin,Fluoroquinolone,DNA gyrase inhibition,Bacterial infection
+34,Levofloxacin,Levofloxacin,Fluoroquinolone,DNA gyrase inhibition,Bacterial infection
+35,Doxycycline,Doxycycline,Tetracycline,30S ribosome inhibition,Bacterial infection
+36,Tetracycline,Tetracycline,Tetracycline,30S ribosome inhibition,Bacterial infection
+37,Azithromycin,Azithromycin,Macrolide,50S ribosome inhibition,Bacterial infection
+38,Erythromycin,Erythromycin,Macrolide,50S ribosome inhibition,Bacterial infection
+39,Amoxicillin,Amoxicillin,Penicillin,Cell wall synthesis inhibition,Bacterial infection
+40,Cefixime,Cefixime,Cephalosporin,Cell wall synthesis inhibition,Bacterial infection
+41,Ibuprofen,Ibuprofen,NSAID,COX inhibition,Pain
+42,Diclofenac,Diclofenac,NSAID,COX inhibition,Pain
+43,Naproxen,Naproxen,NSAID,COX inhibition,Pain
+44,Paracetamol,Acetaminophen,Analgesic,Central COX inhibition,Pain/Fever
+45,Prednisolone,Prednisolone,Corticosteroid,Glucocorticoid receptor agonist,Inflammation
+46,Dexamethasone,Dexamethasone,Corticosteroid,Glucocorticoid receptor agonist,Inflammation
+47,Phenytoin,Phenytoin,Antiepileptic,Sodium channel blocker,Epilepsy
+48,Carbamazepine,Carbamazepine,Antiepileptic,Sodium channel blocker,Epilepsy
+49,Valproic Acid,Valproic Acid,Antiepileptic,GABA enhancement,Epilepsy
+50,Phenobarbital,Phenobarbital,Barbiturate,GABA-A receptor agonist,Epilepsy

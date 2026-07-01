@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pandas
+numpy
+networkx
+python-multipart
+pydantic
+openpyxl
+rapidfuzz>=3.0.0

@@ -1,0 +1,89 @@
+﻿food_name,group_id,group_name
+Pizza,FG001,High Fat Foods
+Cheeseburger,FG001,High Fat Foods
+Burger,FG001,High Fat Foods
+French Fries,FG001,High Fat Foods
+Fried Chicken,FG001,High Fat Foods
+Butter,FG001,High Fat Foods
+Cheese,FG001,High Fat Foods
+Paneer,FG001,High Fat Foods
+Cream,FG001,High Fat Foods
+Ice Cream,FG001,High Fat Foods
+Banana,FG002,High Potassium Foods
+Potato,FG002,High Potassium Foods
+Sweet Potato,FG002,High Potassium Foods
+Coconut Water,FG002,High Potassium Foods
+Avocado,FG002,High Potassium Foods
+Spinach,FG003,High Vitamin K Foods
+Kale,FG003,High Vitamin K Foods
+Broccoli,FG003,High Vitamin K Foods
+Cabbage,FG003,High Vitamin K Foods
+Lettuce,FG003,High Vitamin K Foods
+Pickles,FG004,High Sodium Foods
+Chips,FG004,High Sodium Foods
+Instant Noodles,FG004,High Sodium Foods
+Salted Peanuts,FG004,High Sodium Foods
+Popcorn (Salted),FG004,High Sodium Foods
+Oats,FG005,High Fiber Foods
+Brown Rice,FG005,High Fiber Foods
+Whole Wheat Bread,FG005,High Fiber Foods
+Apple,FG005,High Fiber Foods
+Lentils,FG005,High Fiber Foods
+Milk,FG006,High Calcium Foods
+Yogurt,FG006,High Calcium Foods
+Cheese,FG006,High Calcium Foods
+Paneer,FG006,High Calcium Foods
+Tofu,FG006,High Calcium Foods
+Spinach,FG007,High Iron Foods
+Liver,FG007,High Iron Foods
+Red Meat,FG007,High Iron Foods
+Beans,FG007,High Iron Foods
+Chickpeas,FG007,High Iron Foods
+Milk,FG008,Dairy Products
+Yogurt,FG008,Dairy Products
+Cheese,FG008,Dairy Products
+Butter,FG008,Dairy Products
+Paneer,FG008,Dairy Products
+Grapefruit,FG009,Grapefruit Products
+Grapefruit Juice,FG009,Grapefruit Products
+Beer,FG010,Alcoholic Beverages
+Wine,FG010,Alcoholic Beverages
+Whiskey,FG010,Alcoholic Beverages
+Vodka,FG010,Alcoholic Beverages
+Rum,FG010,Alcoholic Beverages
+Coffee,FG011,Caffeinated Products
+Black Tea,FG011,Caffeinated Products
+Green Tea,FG011,Caffeinated Products
+Energy Drink,FG011,Caffeinated Products
+Cola,FG011,Caffeinated Products
+Aged Cheese,FG012,Tyramine Rich Foods
+Salami,FG012,Tyramine Rich Foods
+Pepperoni,FG012,Tyramine Rich Foods
+Soy Sauce,FG012,Tyramine Rich Foods
+Kimchi,FG012,Tyramine Rich Foods
+Garlic,FG013,Garlic Products
+Garlic Powder,FG013,Garlic Products
+Soybeans,FG014,Soy Products
+Soy Milk,FG014,Soy Products
+Tofu,FG014,Soy Products
+Tempeh,FG014,Soy Products
+Green Tea,FG015,Green Tea Products
+Matcha,FG015,Green Tea Products
+Candy,FG016,High Sugar Foods
+Chocolate,FG016,High Sugar Foods
+Soft Drink,FG016,High Sugar Foods
+Cake,FG016,High Sugar Foods
+Egg Yolk,FG017,High Cholesterol Foods
+Shrimp,FG017,High Cholesterol Foods
+Organ Meat,FG017,High Cholesterol Foods
+Chicken Breast,FG018,High Protein Foods
+Eggs,FG018,High Protein Foods
+Fish,FG018,High Protein Foods
+Lentils,FG018,High Protein Foods
+Orange,FG019,Citrus Fruits
+Lemon,FG019,Citrus Fruits
+Sweet Lime,FG019,Citrus Fruits
+Spinach,FG020,Leafy Green Vegetables
+Kale,FG020,Leafy Green Vegetables
+Lettuce,FG020,Leafy Green Vegetables
+Swiss Chard,FG020,Leafy Green Vegetables
