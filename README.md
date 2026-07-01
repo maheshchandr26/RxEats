@@ -6,7 +6,7 @@ RxEats AI is an AI-powered clinical decision support system that analyzes food�
 
 🚀 Live Demo
 
-🌐 Hugging Face: (Add your deployed Space URL here)
+🌐 Hugging Face: https://huggingface.co/spaces/Maheshchandra26/rxeats-api
 
 ✨ Features
 
