@@ -1,14 +1,14 @@
 ---
-💊 RxEats AI
+# 💊 RxEats AI
 Explainable AI-Powered Clinical Food–Drug Interaction System
 
 RxEats AI is an AI-powered clinical decision support system that analyzes food–drug interactions using a custom-built Knowledge Graph. The system provides explainable reasoning, interaction severity, clinical effects, recommendations, nutrient analysis, and visual reasoning paths to help users understand why a particular interaction occurs.
 
-🚀 Live Demo
+# 🚀 Live Demo
 
 🌐 Hugging Face: https://huggingface.co/spaces/Maheshchandra26/rxeats-api
 
-✨ Features
+# ✨ Features
 
 🍎 Food–Drug Interaction Analysis
 🧠 Knowledge Graph Reasoning Engine
@@ -21,7 +21,7 @@ RxEats AI is an AI-powered clinical decision support system that analyzes food�
 🎨 Streamlit Frontend
 ☁️ Docker Deployment on Hugging Face Spaces
 
-System Architecture
+# System Architecture
 
 User
    │
@@ -39,11 +39,11 @@ Knowledge Graph
 Clinical Knowledge Base
 
 
-🧠 Knowledge Graph Structure
+# 🧠 Knowledge Graph Structure
 
 The system models clinical knowledge using a heterogeneous knowledge graph.
 
-Node Types
+## Node Types
 
 Food
 Food Group
@@ -52,7 +52,7 @@ Drug
 Mechanism
 Clinical Explanation
 
-Relationships
+## Relationships
 
 CONTAINS
 BELONGS_TO
@@ -60,7 +60,7 @@ AFFECTS
 HAS_MECHANISM
 HAS_EXPLANATION
 
-Technologies Used
+# Technologies Used
 
 Category	Technology
 Language	Python
@@ -73,7 +73,7 @@ Deployment	Docker
 Hosting	Hugging Face Spaces
 Version Control	Git & GitHub
 
-⚙️ Installation
+# ⚙️ Installation
 git clone https://github.com/maheshchandr26/RxEats.git
 
 cd RxEats
@@ -88,7 +88,7 @@ cd frontend
 
 streamlit run app.py
 
-📊 Example Analysis
+# 📊 Example Analysis
 
 Food
 
@@ -106,7 +106,20 @@ Recommendation: Monitor Potassium Levels
 AI Reasoning Path Generated
 Knowledge Graph Visualization
 
-🎯 Future Improvements
+# 📸 Screenshots
+## Home
+<img width="1908" height="861" alt="home" src="https://github.com/user-attachments/assets/a4eccfa2-fd69-48cd-a372-bc0704ea0ec7" />
+
+## Clinical Dashboard
+l<img width="1492" height="582" alt="dashboard" src="https://github.com/user-attachments/assets/ca27e89c-66aa-4223-aa77-c2f0654b7179" />
+
+## Drug Interaction Report
+<img width="925" height="437" alt="interaction-report" src="https://github.com/user-attachments/assets/da1ab9a5-8036-4850-afa8-f876837115c2" />
+
+## AI Reasoning
+<img width="1415" height="180" alt="ai-reasoning" src="https://github.com/user-attachments/assets/de6f3fe9-5c5f-453a-a969-804f07b958f1" />
+
+# 🎯 Future Improvements
 
 PDF Clinical Reports
 Interactive Graph Visualization
@@ -116,7 +129,7 @@ LLM-powered Clinical Summaries
 Patient History
 Electronic Health Record (EHR) Integration
 
-👨‍💻 Author
+# 👨‍💻 Author
 
 Mahesh Chandra
 
@@ -124,9 +137,9 @@ M.Sc. Computer Science (Data Science)
 
 Panjab University
 
-GitHub: https://github.com/maheshchandr26
+## GitHub: https://github.com/maheshchandr26
 
-LinkedIn: www.linkedin.com/in/mahesh-chandra26
+## LinkedIn: www.linkedin.com/in/mahesh-chandra26
 
 ⭐ Support
 
